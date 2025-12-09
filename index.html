@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Quicksand:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <script src="./assets/js/script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="nav-link">Accueil</a>
+            <a href="#projects-section" class="nav-link">Projets</a>
+            <!-- Ajout de l'image du logo-->
+            <img class="logo" src="./assets/img/logo.png" alt="Logo">
+            <a href="#about-section" class="nav-link">À propos</a>
+            <a href="#contact-section" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Mot japonais a mettre en colonne à gauche -->
+        <section class="japanese-word">
+            <div class="vertical-text">さくら</div>
+        </section>
+        <!-- Section Hero -->
+        <section class="hero">
+            <h1>BASTIEN BERCERON</h1>
+            <p>Découvrez mes projets !</p>
+            <button class="btn">Voir mes travaux</button>
+        </section>
+        <!-- Présentation -->
+        <section id="about-section">
+            <h2>À propos de moi</h2>
+            <p>Étudiant en première année de design et programmation.
+            Créatif, et passionné par l’innovation, la résolution de problème
+            et la transmission de savoir. Mon parcours m’a permis
+            de développer une forte curiosité sur ces domaines et ainsi d’avoir un apprentissage continu.</p>
+        </section>
+
+        <!-- Section pour afficher les projets dynamiquement -->
+        <section class="projects" id="projects-section">
+            <h2>Mes Projets</h2>
+            <div class="projects-grid" id="projects-grid"></div>
+        </section>
+
+        <!-- Portrait chinois-->
+        <section class="portrait-chinois">
+            <h2>Mon Portrait Chinois</h2>
+            <ul>
+                <li>Si j'étais un animal, je serais un chat, détendu.</li>
+                <li>Si j'étais une couleur, je serais le vert pour sa profondeur et sa sérénité.</li>
+                <li>Si j'étais une saison, je serais le printemps pour son renouveau et sa vitalité.</li>
+                <li>Si j'étais un instrument de musique, je serais la batterie pour sa polyvalence et son dynamisme.</li>
+            </ul>
+        </section>
+    </main>
+    <!-- Contact Section -->
+    <section class="contact" id="contact-section">
+        <h2>Contactez-moi</h2>
+        <form id="contact-form">
+            <input id="nom" type="text" placeholder="Votre nom" required>
+            <input id="email" type="email" placeholder="Votre email" required>
+            <textarea id="message" placeholder="Votre message" required></textarea>
+            <button id="envoyer" type="submit" class="btn">Envoyer</button>
+        </form>
+    </section>
+    <footer class="footer">
+        <p>&copy; 2024 Mon Portfolio. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
